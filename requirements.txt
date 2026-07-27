@@ -1,0 +1,10 @@
+# For the analysis notebook (data/prepare_data.py + notebook/analysis.ipynb)
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+nbformat>=5.10
+jupyter>=1.0
+
+# For the dashboard specifically, see dashboard/requirements.txt
+# (Streamlit Community Cloud reads that file automatically when the
+# main file path is set to dashboard/app.py)
